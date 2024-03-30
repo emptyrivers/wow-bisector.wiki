@@ -1,1 +1,1 @@
-Welcome to the wow-bisector wiki!
+This wiki is used to document all past Bisector Report versions, in case you ever receive a report from an outdated copy of Bisector.
